@@ -1,0 +1,31 @@
+
+/* Navbar custom styles */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.6); /* semi-transparent dark background */
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+  color: #f8f9fa !important; /* light text */
+  margin-left: 15px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffcc00 !important; /* gold highlight */
+}
+
+.hero {
+  background: url('images/hero.jpg') no-repeat center center;
+  background-size: cover; /* ensures it covers the full hero section */
+  height: 100vh; /* full screen height */
+}
+.card-img-top {
+  height: 250px;   /* pick a uniform height for the 3 images */
+  object-fit: cover; /* crops the image nicely so it doesn't stretch and look blur */
+}

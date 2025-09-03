@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Enobs Travel Agency</title>
+    <!-- Google Fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-primary">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <a class="navbar-brand" href="#">Enobs Travel Agency</a>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#hero">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#destinations">Destinations</a>
+        </li>    
+        <li class="nav-item">
+          <a class="nav-link active" href="#Tours">Tours</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#Contact Us">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<section class="hero d-flex align-items-center justify-content-center text-center">
+  <div>
+    <h1 class="display-4 display-md-3 text-white">Explore The World With Us</h1>    <p class="text-white">Unforgettable journeys, one destination at a time.</strong></p>
+    <a href="#destinations" class="btn btn-primary btn-lg">Book Now</a>
+  </div>
+</section>
+<section id="destinations"  class="destinations py-5"> <!--created destination section with padding py-5-->
+  <div class="container">
+    <h2 class="text-center mb-5">Popular Destinations</h2>
+    <div class="row">
+      <!-- bootstrap cards will go here -->
+       <div class="col-md-4 mb-4"> <!--md-4 makes 3 equal columns on medium (tablet) and larger. mb-4 margin bottom, so cards don’t stick together vertically on small screens.-->
+  <div class="card h-100"> 
+    <!-- Bootstrap card, h-100 makes them equal height. -->
+    <img src="images/paris.jpg" class="card-img-top" alt="Paris">
+    <!-- Bootstrap class for card image. -->
+    <div class="card-body text-center">
+      <!-- centers the content inside. -->
+      <h5 class="card-title">Paris, France</h5>
+      <p class="card-text">The city of lights and love, famous for its art, fashion, and the Eiffel Tower.</p>
+      <a href="#" class="btn btn-primary">Learn More</a>
+    </div>
+  </div>
+</div>
+<div class="col-md-4 mb-4">
+  <div class="card h-100">
+    <img src="images/dubai.jpg" class="card-img-top" alt="Dubai">
+    <div class="card-body text-center">
+      <h5 class="card-title">Dubai, UAE</h5>
+      <p class="card-text">A luxury travel hub, home to the Burj Khalifa, desert adventures, and stunning beaches.</p>
+      <a href="#" class="btn btn-primary">Learn More</a>
+    </div>
+  </div>
+</div>
+<div class="col-md-4 mb-4">
+  <div class="card h-100">
+    <img src="images/new_york.jpg" class="card-img-top" alt="New York">
+    <div class="card-body text-center">
+      <h5 class="card-title">New York, USA</h5>
+      <p class="card-text">The city that never sleeps, known for Times Square, Central Park, and Broadway.</p>
+      <a href="#" class="btn btn-primary">Learn More</a>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+<section id="Tours" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Tour Packages</h2>
+    <div class="accordion" id="toursAccordion">
+
+      <!-- Paris Accordion Item -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingParis">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseParis" aria-expanded="true" aria-controls="collapseParis">
+            Paris Tour
+          </button>
+        </h2>
+        <div id="collapseParis" class="accordion-collapse collapse show" aria-labelledby="headingParis" data-bs-parent="#toursAccordion">
+          <div class="accordion-body">
+            Experience the timeless charm of Paris!  
+            <ul>
+              <li>Guided visit to the Eiffel Tower with panoramic views of the city.</li>
+              <li>Explore the world-famous Louvre Museum and its masterpieces, including the Mona Lisa.</li>
+              <li>Romantic Seine River cruise with dinner onboard.</li>
+              <li>Walk through the historic Montmartre district and enjoy French pastries in a local café.</li>
+            </ul>
+            <a href="#">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dubai Accordion Item -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingDubai">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDubai" aria-expanded="false" aria-controls="collapseDubai">
+            Dubai Tour
+          </button>
+        </h2>
+        <div id="collapseDubai" class="accordion-collapse collapse" aria-labelledby="headingDubai" data-bs-parent="#toursAccordion">
+          <div class="accordion-body">
+            Discover the dazzling modern wonders of Dubai!  
+            <ul>
+              <li>Visit the iconic Burj Khalifa and enjoy breathtaking views from the observation deck.</li>
+              <li>Desert safari adventure with dune bashing, camel rides, and a traditional Bedouin dinner.</li>
+              <li>Shopping spree at the Dubai Mall and Gold Souk markets.</li>
+              <li>Relax on pristine Jumeirah Beach or take a yacht cruise along Dubai Marina.</li>
+            </ul>
+            <a href="#">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- New York Accordion Item -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingNewYork">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNewYork" aria-expanded="false" aria-controls="collapseNewYork">
+            New York Tour
+          </button>
+        </h2>
+        <div id="collapseNewYork" class="accordion-collapse collapse" aria-labelledby="headingNewYork" data-bs-parent="#toursAccordion">
+          <div class="accordion-body">
+            Explore the vibrant energy of New York City!
+            <ul>
+              <li>See the Statue of Liberty and Ellis Island with a ferry tour.</li>
+              <li>Stroll through Central Park or take a horse-drawn carriage ride.</li>
+              <li>Experience the excitement of Times Square and Broadway shows.</li>
+              <li>Visit the 9/11 Memorial & Museum and One World Observatory.</li>
+              <li>Enjoy shopping on Fifth Avenue and food tours in Chinatown or Little Italy.</li>
+            </ul>
+            <a href="#">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="Contact Us" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form>
+      <!-- All of the form fields are below -->
+       <div class="mb-3">
+  <label for="name" class="form-label">Name</label>
+  <input type="text" class="form-control" id="name" placeholder="Enter your name">
+</div>
+
+<div class="mb-3">
+  <label for="email" class="form-label">Email</label>
+  <input type="email" class="form-control" id="email" placeholder="Enter your email">
+</div>
+
+<div class="mb-3">
+  <label for="destination" class="form-label">Destination of Interest</label>
+  <select class="form-select" id="destination">
+    <option selected>Select a destination</option>
+    <option value="paris">Paris</option>
+    <option value="dubai">Dubai</option>
+    <option value="newyork">New York</option>
+  </select>
+</div>
+
+<div class="mb-3">
+  <label for="message" class="form-label">Message</label>
+  <textarea class="form-control" id="message" rows="4" placeholder="Write your message here..."></textarea>
+</div>
+
+<button type="submit" class="btn btn-primary">Send Message</button>
+
+    </form>
+  </div>
+</section>
+<footer class="bg-dark text-white text-center py-4">
+  <p>© 2025 Enobs Travel Agency. All rights reserved.</p>
+  <div>
+    <a href="https://facebook.com/ezekiel.tobi" text-white me-3 target="_blank"><i class="bi bi-facebook"></i></a>
+    <a href="https://twitter.com/eazytbay" class="text-white me-3" target="_blank"><i class="bi bi-twitter"></i></a>
+    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+  </div>
+</footer>
+
+  </body>
+</html>

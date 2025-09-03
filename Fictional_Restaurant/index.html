@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>La Bella Cuisine</title>
+    <!--Adding Google Fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">La Bella Cuisine</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#About Us">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#Contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- Now for the Hero Section -->
+<section id="home" class="hero d-flex align-items-center text-center text-white">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Taste the Magic of La Bella Cuisine</h1>
+    <p class="lead mb-4">Where every dish is crafted with love & flavor</p>
+    <a href="#menu" class="btn btn-warning btn-lg">Explore Our Menu</a>
+  </div>
+</section>
+<section id="menu" class="menu py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Our Menu</h2>
+    <div class="row g-4">
+
+      <!-- Menu Item 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="images/pasta.jpg" class="card-img-top" alt="Delicious Pasta">
+          <div class="card-body text-center">
+            <h5 class="card-title">Creamy Alfredo Pasta</h5>
+            <p class="card-text">Rich and creamy Alfredo sauce tossed with fresh fettuccine pasta.</p>
+            <p class="fw-bold">$12.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Item 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="images/pizza.jpg" class="card-img-top" alt="Cheesy Pizza">
+          <div class="card-body text-center">
+            <h5 class="card-title">Margherita Pizza</h5>
+            <p class="card-text">Classic pizza with fresh mozzarella, basil, and tomato sauce.</p>
+            <p class="fw-bold">$10.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Item 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="images/salad.jpg" class="card-img-top" alt="Healthy Salad">
+          <div class="card-body text-center">
+            <h5 class="card-title">Garden Fresh Salad</h5>
+            <p class="card-text">Crisp lettuce, cherry tomatoes, cucumber, and house dressing.</p>
+            <p class="fw-bold">$8.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Item 4 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="images/chicken.jpg" class="card-img-top" alt="Grilled Chicken">
+          <div class="card-body text-center">
+            <h5 class="card-title">Grilled Chicken</h5>
+            <p class="card-text">Juicy grilled chicken served with roasted vegetables and herbs.</p>
+            <p class="fw-bold">$14.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Item 5 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="images/cake.jpg" class="card-img-top" alt="Chocolate Lava Cake">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chocolate Lava Cake</h5>
+            <p class="card-text">Warm chocolate cake with a gooey molten center, served with ice cream.</p>
+            <p class="fw-bold">$6.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Item 6 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="images/lemonade.jpg" class="card-img-top" alt="Fresh Lemonade">
+          <div class="card-body text-center">
+            <h5 class="card-title">Fresh Lemonade</h5>
+            <p class="card-text">Refreshing homemade lemonade with a hint of mint.</p>
+            <p class="fw-bold">$3.99</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="About Us" class="py-5">
+  <div class="row align-items-stretch">
+  <!-- First Column: The restaurant Image goes here -->
+  <div class="col-md-6">
+    <img src="images/restaurant.jpg" class="img-fluid rounded h-100 w-100 object-fit-cover" alt="Restaurant Interior">
+  </div>
+
+  <!-- Second Column: text aboth the restaurant goes here -->
+  <div class="col-md-6">
+    <h2>About La Bella Cuisine</h2>
+    <p>
+      At La Bella Cuisine, every dish tells a story — a story of heritage, passion, and flavor. Nestled in the heart of the city, we bring the timeless charm of Italy to your table with recipes passed down through generations.
+      From our silky handmade pasta to our stone-fired pizzas bubbling with flavor, each bite is crafted with the finest, locally sourced ingredients and a sprinkle of love from our chefs. Our menu is a journey — from the rustic hills of Tuscany to the vibrant streets of Naples — designed to delight every palate.
+      But dining with us is more than just food; it’s an experience. Step into a warm, elegant atmosphere where the aroma of fresh herbs fills the air, laughter echoes across tables, and every guest is treated like famiglia. Whether you’re planning a romantic dinner, celebrating with friends, or sharing a family feast, La Bella Cuisine is the place where unforgettable memories are made.
+      Come hungry. Leave inspired
+    </p>
+  </div>
+</section>
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" rows="5" class="form-control" placeholder="Write your message" required></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn btn-dark">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="bg-dark text-white text-center py-4">
+  <p>© 2025 La Bella Cuisine. All rights reserved.</p>
+  <div>
+    <a href="https://facebook.com/ezekiel.tobi" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+    <a href="https://twitter.com/eazytbay" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+  </div>
+</footer>
+
+
+  </body>
